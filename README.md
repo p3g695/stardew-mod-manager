@@ -1,4 +1,4 @@
-# [Stardew] Mod Manager
+# Stardew Mod Manager
 
 A lightweight mod manager and patcher for **[Game Name]** that helps you install, toggle, and back up mods cleanly.
 
